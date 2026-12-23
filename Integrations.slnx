@@ -16,6 +16,7 @@
   </Folder>
   <Folder Name="/samples/">
     <Project Path="samples/DtuSpaceClientSample/DtuSpaceClientSample.csproj" />
+    <Project Path="samples/PcIndexOrgClientSample/PcIndexOrgClientSample.csproj" />
     <Project Path="samples/WdcClientSample/WdcClientSample.csproj" />
     <Project Path="samples/FmiClientSample/FmiClientSample.csproj" />
     <Project Path="samples/NoaaClientSample/NoaaClientSample.csproj" />
@@ -35,6 +36,7 @@
   <Folder Name="/src/">
     <File Path="src\Directory.Build.props" />
     <Project Path="src\DtuSpaceClient\DtuSpaceClient.csproj" />
+    <Project Path="src\PcIndexOrgClient\PcIndexOrgClient.csproj" />
     <Project Path="src/WdcClient/WdcClient.csproj" />
     <Project Path="src/FmiClient/FmiClient.csproj" />
     <Project Path="src\NoaaClient\NoaaClient.csproj" />

@@ -42,6 +42,7 @@ All packages are distributed via NuGet and target **.NET 10.0** and **.NET 11.0*
 ```bash
 dotnet add package AuroraScienceHub.Integrations.NoaaClient
 dotnet add package AuroraScienceHub.Integrations.DtuSpaceClient
+dotnet add package AuroraScienceHub.Integrations.PcIndexOrgClient
 dotnet add package AuroraScienceHub.Integrations.WdcClient
 dotnet add package AuroraScienceHub.Integrations.FmiClient
 ```
@@ -96,6 +97,16 @@ See [detailed documentation](src/NoaaClient/README.md) for usage examples and AP
 | **PC-Index Client** | Polar Cap North (PCN) index — near-real-time 1-minute quick-look CSV data (~10 minutes lag)          |
 
 See [detailed documentation](src/DtuSpaceClient/README.md) for usage examples and API reference.
+
+### PC Index Portal Integrations
+
+**[AuroraScienceHub.Integrations.PcIndexOrgClient](src/PcIndexOrgClient/)** - pcindex.org data access
+
+| Component           | Description                                                                                          |
+|---------------------|------------------------------------------------------------------------------------------------------|
+| **PC-Index Client** | Polar Cap South (PCS) index — near-real-time 1-minute quick-look CSV data, current day updated every minute |
+
+See [detailed documentation](src/PcIndexOrgClient/README.md) for usage examples and API reference.
 
 ### World Data Center for Geomagnetism, Kyoto Integrations
 

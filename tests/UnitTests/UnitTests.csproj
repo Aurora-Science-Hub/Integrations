@@ -12,6 +12,7 @@
     <ProjectReference Include="..\..\src\WdcClient\WdcClient.csproj" />
     <ProjectReference Include="..\..\samples\WdcClientSample\WdcClientSample.csproj" />
     <ProjectReference Include="..\..\src\DtuSpaceClient\DtuSpaceClient.csproj" />
+    <ProjectReference Include="..\..\src\PcIndexOrgClient\PcIndexOrgClient.csproj" />
     <ProjectReference Include="..\..\src\NoaaClient\NoaaClient.csproj" />
   </ItemGroup>
   
@@ -19,6 +20,7 @@
     <EmbeddedResource Include="FmiClient\FmiElectrojet\Samples\**" />
     <EmbeddedResource Include="WdcClient\DstIndex\Samples\**" />
     <EmbeddedResource Include="DtuSpaceClient\PcIndex\Samples\**" />
+    <EmbeddedResource Include="PcIndexOrgClient\PcsIndex\Samples\**" />
     <EmbeddedResource Include="NoaaClient\Ace\Samples\**" />
     <EmbeddedResource Include="NoaaClient\KpIndex\Samples\**" />
   </ItemGroup>
