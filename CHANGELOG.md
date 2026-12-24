@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.10.0] - Unreleased
+
+### Added
+
+#### PcIndexOrgClient Package
+- New `AuroraScienceHub.Integrations.PcIndexOrgClient` package for the Polar Cap South (PCS) quick-look index from pcindex.org, registered via `AddPcIndexOrgClients(configuration)` with `PcIndexOrgClientOptions` (`PcIndexOrg` section, `ServerUrl`, `UseProxy`)
+- `IPcsIndexClient.GetPcsAsync(DateOnly, CancellationToken)` — near-real-time 1-minute quick-look PCS index for a UTC day; missing values (`NaN`, `99999.00`) map to `null`, unpublished day files (`404`) return an empty list
+- `IPcsIndexClient.GetPcsAsync(DateOnly from, DateOnly to, CancellationToken)` — PCS for an inclusive range of up to 30 UTC days (the quick-look archive depth), requested day by day and returned in time order
+- Debug logging for unpublished day files and the number of parsed records per day
+- `PcIndexOrgClientSample` interactive console application demonstrating the PCS client
+
 ## [1.9.0] - Unreleased
 
 ### Changed
@@ -190,6 +201,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Embedded debug symbols in NuGet packages
 - GitHub Actions CI/CD pipeline for build and test
 
+[1.10.0]: https://github.com/Aurora-Science-Hub/Integrations/compare/ac378c6...main
+[1.9.0]: https://github.com/Aurora-Science-Hub/Integrations/compare/1fc9971...ac378c6
 [1.8.0]: https://github.com/Aurora-Science-Hub/Integrations/compare/a7e45d3...main
 [1.7.0]: https://github.com/Aurora-Science-Hub/Integrations/compare/15c222b...a7e45d3
 [1.6.1]: https://github.com/Aurora-Science-Hub/Integrations/compare/96afa44...15c222b

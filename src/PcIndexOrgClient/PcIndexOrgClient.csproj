@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>AuroraScienceHub.Integrations.PcIndexOrgClient</AssemblyName>
+    <PackageId>AuroraScienceHub.Integrations.PcIndexOrgClient</PackageId>
+    <Description>PC Index portal data integration client for the Polar Cap South (PCS) index</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AuroraScienceHub.Framework.Http" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Http" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+
+  <PropertyGroup Label="Package info">
+    <PackageDescription>
+      Provides an HTTP client for the Polar Cap South (PCS) quick-look index published by AARI and DTU Space at pcindex.org.
+    </PackageDescription>
+    <PackageTags>pcindex;pc-index;pcs;polar-cap;south;space-weather;geomagnetic;aurora;integration</PackageTags>
+  </PropertyGroup>
+
+</Project>
